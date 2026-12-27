@@ -1,0 +1,12 @@
+{
+  "image_inventory": 18,
+  "text_units": 238,
+  "xml_relaxng": "TEI P5 tei_all",
+  "cff_schema": "1.2.0",
+  "ordered_text_roundtrip": "passed",
+  "content_sha256": {
+    "transcription.json": "5161d4d1128149b19711cb1d8699ea2c17df8bbc688658cc568984589626f8c6",
+    "transcription.txt": "7821d9e50139d2691b97d7bf2946b20fc4e558291e02f262c91fa3a3f685e085",
+    "transcription.tei.xml": "d3c3d335ab56b8214fff416e7db4dc5682ade9f168d3387c8a5ba299a2960945"
+  }
+}

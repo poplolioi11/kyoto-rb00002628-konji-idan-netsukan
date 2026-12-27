@@ -1,0 +1,52 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.24440356",
+  "concept_doi": "10.5281/zenodo.24440082",
+  "base_archive_sha256": "f97abe84598906d2344cd6dbdf5bbf9b3336a5ed309a2fe33a8ed56528d947ab",
+  "editor": "Chu, Chen-Yu",
+  "scope": "This edition records targeted AI review of the cited images with earlier readings visible. The original review logs are historical. No human verification or accuracy assessment is claimed.",
+  "position_convention": "Zero-based Unicode code points in the indicated unit of the preceding edition. End excluded. Image regions give the approximate context in pixels from the upper left as [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 12,
+      "unit": "f012-left-c05",
+      "start": 14,
+      "end": 15,
+      "before": "シ",
+      "after": "メ",
+      "decision": "採用",
+      "reason": "「渇」下兩筆交叉成「メ」，可與同欄上文「シ」的分筆對照。",
+      "source_image_sha256": "4831a36aadeb33a5b1687016c53fdcadea2c2cb8bc82cd1da58f0d29c9369019",
+      "source_image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002628%2FRB00002628_00012_0.ptif/full/2000,/0/default.jpg",
+      "bbox_xyxy": [
+        659,
+        267,
+        744,
+        1200
+      ],
+      "base_frame_sha256": "4831a36aadeb33a5b1687016c53fdcadea2c2cb8bc82cd1da58f0d29c9369019"
+    },
+    {
+      "id": "C002",
+      "frame": 15,
+      "unit": "f015-left-c07",
+      "start": 4,
+      "end": 5,
+      "before": "醫",
+      "after": "医",
+      "decision": "採用",
+      "reason": "「若」下字可見匚內的矢與下橫，按底本作「医」。",
+      "source_image_sha256": "31589370d286ad4e667b368e47e09cf54be7a2ad81614ac6c2afb38b08e40b4f",
+      "source_image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00002628%2FRB00002628_00015_0.ptif/full/2000,/0/default.jpg",
+      "bbox_xyxy": [
+        542,
+        294,
+        627,
+        1191
+      ],
+      "base_frame_sha256": "31589370d286ad4e667b368e47e09cf54be7a2ad81614ac6c2afb38b08e40b4f"
+    }
+  ]
+}
